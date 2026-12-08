@@ -64,7 +64,7 @@ GEM
     concurrent-ruby (1.1.7)
     crack (0.4.3)
       safe_yaml (~> 1.0.0)
-    crass (1.0.6)
+    crass (1.0.8)
     diff-lcs (1.4.4)
     erubi (1.9.0)
     ffi (1.13.1)
